@@ -7,7 +7,7 @@
 [![License: Dual](https://img.shields.io/badge/License-AGPL_v3_|_Commercial-blue.svg)](LICENSE)
 [![Commercial: Available](https://img.shields.io/badge/Commercial-Available-brightgreen.svg)](LICENSE.md#6-how-to-obtain-a-commercial-license)
 [![Security Policy](https://img.shields.io/badge/Security-Policy-important.svg)](SECURITY.md)
-[![Author: Daniel T. Sasser II](https://img.shields.io/badge/Author-Daniel_T._Sasser_II-orange.svg)](https://dansasser.me/)
+[![Author: Daniel T. Sasser II](https://img.shields.io/badge/Author-Daniel_T._Sasser_II-orange.svg)](https://dansasser.blog/)
 [![Governed Cognition](https://img.shields.io/badge/Focus-Governed_Cognition-blue.svg)](./)
 [![Energy Efficiency](https://img.shields.io/badge/Principle-Energy_Efficient_Architecture-lightgrey.svg)](./)
 
@@ -394,7 +394,7 @@ The SIM-ONE Framework is provided under a **dual-license model**:
 
 **📄 See the complete [`LICENSE`](./LICENSE) file for full terms and conditions.**
 
-**❓ Questions about licensing?** Contact: **Daniel T. Sasser II** via [dansasser.me](https://dansasser.me)
+**❓ Questions about licensing?** Contact: **Daniel T. Sasser II** via [dansasser.blog](https://dansasser.blog)
 
 ---
 
@@ -413,7 +413,7 @@ See the full policy in [SECURITY.md](./SECURITY.md).
 
 ## Author
 
-**Daniel T. Sasser II** — [dansasser.me](https://dansasser.me)  
+**Daniel T. Sasser II** — [dansasser.blog](https://dansasser.blog)  
 Founder, **SIM‑ONE Framework** • [Part of the Gorombo Agent Ecosystem](https://gorombo.com)  
 
 ---

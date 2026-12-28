@@ -102,7 +102,7 @@ Before submitting significant changes:
 If you are aligned with SIM‑ONE’s mission and want to collaborate:
 
 * Open a **Discussion** in the GitHub repo.
-* Contact the project lead through [dansasser.me](https://dansasser.me).
+* Contact the project lead through [dansasser.blog](https://dansasser.blog).
 * Mention your field of expertise and how you envision contributing.
 
 ---

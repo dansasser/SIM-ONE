@@ -20,7 +20,7 @@ I believe that a better path forward is not only necessary but possible—one bu
 
 ### Connect
 
-* **Website:** [dansasser.me](https://dansasser.me)
+* **Website:** [dansasser.blog](https://dansasser.blog)
 * **LinkedIn:** [linkedin.com/in/dansasser/](https://www.linkedin.com/in/dansasser/)
 * **Sim-One Project:** [github.com/dansasser/SIM-ONE](https://github.com/dansasser/SIM-ONE)
 * **Follow on Facebook** [facebook.com/danielsasserII](https://www.facebook.com/danielsasserII)

@@ -17,7 +17,7 @@ Independent AI Researcher & Cognition Architect
 Sasser Development, LLC   
   
 Email: [contact@gorombo.com](mailto:contact@gorombo.com)   
-Website: [dansasser.me](https://dansasser.me)   
+Website: [dansasser.blog](https://dansasser.blog)   
 LinkedIn: [linkedin.com/in/dansasser/](https://www.linkedin.com/in/dansasser/)   
 
 ─────────────────────────────────────────────────────────────────────
